@@ -18,7 +18,7 @@ import java.util.Map;
 public class TestAiController {
 
     private static final String API_URL = "https://router.nerver.cc/v1/chat/completions";
-    private static final String API_KEY = "sk-zBuKgh2JRFN7DTOwn4oJdgYFbhI81xLalgLp8Jg3lN9paX5l";
+    private static final String API_KEY = "sk-xxxx";
     private static final String MODEL = "gpt-5.5";
 
     private final RestTemplate restTemplate;
